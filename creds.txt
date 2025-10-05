@@ -1,2 +1,0 @@
-username=kavya
-password=kavya123
